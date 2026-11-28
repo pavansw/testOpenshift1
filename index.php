@@ -7,7 +7,7 @@
 
 <?php
     // Variables start with a $ sign
-    $userName = "Alex";
+    $userName = "Pavan Wankhade";
     $items = ["Laptop", "Keyboard", "Mouse"];
 
     // Outputting text
