@@ -1,7 +1,7 @@
 
 <?php
 $eventName = "Build with AI (Gemini)";
-$eventSeries = "Pre DevFest Pune '26";
+$eventSeries = "Pre DevFest Pune 28th Nov 2026";
 $organizer = "Hewlett Packard Enterprise (HPE)";
 $community = "Google Developer Groups";
 $location = "Pune, India";
