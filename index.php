@@ -376,7 +376,7 @@ footer {
     <h1 class="event-title">
         <?= $eventName ?> -
         <span class="highlight"><?= $eventSeries ?></span>
-        Workshop Series 7.0 |
+        Workshop Series 8.0 |
         <?= $organizer ?>
     </h1>
 
